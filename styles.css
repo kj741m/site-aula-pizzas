@@ -1,0 +1,136 @@
+body {
+	margin: 0;
+	padding: 20px;
+	font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+	font-size: 16px;
+	background-color: #f3f3f3fb;
+}
+
+nav {
+	margin-bottom: 30px;
+}
+
+h1 {
+	font-family: Georgia, 'Times New Roman', Times, serif;
+	font-size: 28px;
+	color: #333;
+	margin-bottom: 15px;
+}
+
+.menu {
+	display: flex;
+	gap: 20px;
+	background-color: #f0f8ff;
+	border: 1px solid #d1e7ff;
+	padding: 10px;
+	border-radius: 5px;
+}
+
+.menu a {
+	text-decoration: none;
+	color: #2c5e8f;
+	font-family: Arial, sans-serif;
+	font-size: 16px;
+	padding: 5px 10px;
+	border-radius: 3px;
+}
+
+.menu a:hover {
+	background-color: #d1e7ff;
+	color: #1a3d5f;
+}
+
+.container {
+	width: 800px;
+	margin: 0 auto;
+}
+
+.block {
+	border: 1px solid #ffd6e0;
+	border-radius: 5px;
+	padding: 20px;
+	margin-bottom: 20px;
+	background-color: #fff9f9;
+	position: relative;
+}
+
+.block h2 {
+	margin-top: 5px;
+	color: #333;
+	font-family: Georgia, 'Times New Roman', Times, serif;
+	font-size: 22px;
+}
+
+.block p {
+	color: #666;
+	line-height: 1.5;
+	font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+	font-size: 16px;
+}
+
+.date {
+	color: #8a6d3b;
+	font-family: monospace;
+	font-size: 14px;
+}
+
+.author {
+	color: #5b8c5a;
+	font-family: Arial, sans-serif;
+	font-size: 14px;
+	font-weight: bold;
+	text-decoration: none;
+}
+
+.author:hover {
+	text-decoration: underline;
+}
+
+.read-more-container {
+	text-align: right;
+}
+
+.read-more {
+	color: #a94442;
+	text-decoration: none;
+	font-family: Arial, sans-serif;
+	font-size: 14px;
+}
+
+.read-more:hover {
+	text-decoration: underline;
+}
+
+footer {
+	margin-top: 30px;
+}
+
+.footer-menu {
+	display: flex;
+	gap: 15px;
+}
+
+.footer-menu a {
+	text-decoration: none;
+	color: #333;
+	background-color: #f0e6ff;
+	padding: 8px 15px;
+	border-radius: 4px;
+	font-family: Arial, sans-serif;
+	font-size: 14px;
+	border: 1px solid #d9c2ff;
+}
+
+.footer-menu a:hover {
+	background-color: #d9c2ff;
+}
+.minha-box{
+	width: 350px;
+	height: 500px;
+	border: 10px;
+}
+.minha-box img {
+    width: 100%; /* A imagem vai ocupar todo o tamanho da box */
+    height: 100%;
+    object-fit: cover; /* Faz a imagem cobrir a box sem distorcer */
+}
